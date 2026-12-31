@@ -1,0 +1,7 @@
+# Install an appropriate PyTorch build separately for the target machine.
+numpy>=1.26
+opencv-contrib-python>=4.10
+mujoco>=3.2
+Pillow>=10
+matplotlib>=3.8
+cv2-enumerate-cameras>=1.1; sys_platform == "win32"

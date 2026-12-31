@@ -1,0 +1,60 @@
+{
+  "n": {
+    "1": {
+      "run": "20261228_123104_703127",
+      "width": 1280,
+      "height": 720,
+      "trial_seconds": 60.00022,
+      "mismatches": 0
+    },
+    "2": {
+      "run": "20261228_123356_615108",
+      "width": 1280,
+      "height": 720,
+      "trial_seconds": 60.06303,
+      "mismatches": 0
+    }
+  },
+  "viewpoint": {
+    "run": "20261228_122537_615412",
+    "manual_errors_px": [
+      5.690241,
+      10.67994,
+      3.40371,
+      14.690374,
+      9.952091,
+      16.434769
+    ]
+  },
+  "q_seeds": {
+    "C_72001": {
+      "first_hits": 246,
+      "first_total": 546,
+      "four_lengths": 0.0967140942811966,
+      "shifted_action_error_rise": 0.15473590663643222
+    },
+    "C_72002": {
+      "first_hits": 231,
+      "first_total": 546,
+      "four_lengths": 0.10773173719644547,
+      "shifted_action_error_rise": 0.1771013414662297
+    },
+    "E_72001": {
+      "first_hits": 330,
+      "first_total": 546,
+      "four_lengths": 0.0877448171377182,
+      "shifted_action_error_rise": null
+    },
+    "E_72002": {
+      "first_hits": 350,
+      "first_total": 546,
+      "four_lengths": 0.09126367419958115,
+      "shifted_action_error_rise": null
+    }
+  },
+  "q_live": {
+    "run": "20261229_045154_445107",
+    "frames": 1001,
+    "elapsed_us": 60062951
+  }
+}

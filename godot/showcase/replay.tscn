@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://showcase/replay.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://pet.tscn" id="2_pet"]
+
+[node name="Replay" type="Control"]
+offset_right = 1280.0
+offset_bottom = 720.0
+script = ExtResource("1_script")
+
+[node name="Pet" parent="." instance=ExtResource("2_pet")]
